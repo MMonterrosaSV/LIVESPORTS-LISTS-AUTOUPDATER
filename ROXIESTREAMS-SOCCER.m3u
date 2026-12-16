@@ -1,29 +1,45 @@
 #EXTM3U
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Kholood vs Al Hilal
-https://tedesco.pawtner.com.au/dep.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Kholood vs Al Hilal [BACKUP]
-https://tedesco.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Ittihad vs Al-Ahli
-https://tedesco.pawtner.com.au/dep.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Ittihad vs Al-Ahli [BACKUP]
-https://tedesco.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Hamburger SV vs Schalke 04
-https://tedesco.pawtner.com.au/tnt4.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Hamburger SV vs Schalke 04 [BACKUP]
-https://tedesco.formaturamaxi.com.br/tnt4.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Udinese vs Frosinone
-https://tedesco.pawtner.com.au/beinhk.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Udinese vs Frosinone [BACKUP]
-https://tedesco.formaturamaxi.com.br/beinhk.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Auxerre vs Toulouse
-https://admin.pawtner.com.au/juve.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Auxerre vs Toulouse [BACKUP]
-https://admin.formaturamaxi.com.br/juve.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Elche vs Sevilla
-https://admin.pawtner.com.au/benfica.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Elche vs Sevilla [BACKUP]
-https://admin.formaturamaxi.com.br/benfica.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Bolton Wanderers vs Wrexham
-https://admin.pawtner.com.au/tnt2.m3u8
-#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Bolton Wanderers vs Wrexham [BACKUP]
-https://admin.formaturamaxi.com.br/tnt2.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Nassr vs Al-Fayha
+https://tedesco.pawtner.com.au/fs2.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Al Nassr vs Al-Fayha [BACKUP]
+https://tedesco.formaturamaxi.com.br/fs2.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",PSG vs Mamelodi Sundowns - Stream 2 (ES)
+https://admin2.pawtner.com.au/beines.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",PSG vs Mamelodi Sundowns - Stream 2 (ES) [BACKUP]
+https://admin2.formaturamaxi.com.br/beines.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",PSG vs Mamelodi Sundowns - Stream 3 (EN)
+https://tedesco.pawtner.com.au/bein.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",PSG vs Mamelodi Sundowns - Stream 3 (EN) [BACKUP]
+https://tedesco.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Crystal Palace vs Sunderland - Stream 2
+https://tedesco.pawtner.com.au/golazo.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Crystal Palace vs Sunderland - Stream 2 [BACKUP]
+https://tedesco.formaturamaxi.com.br/golazo.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Crystal Palace vs Sunderland - Stream 3
+https://admin2.pawtner.com.au/crystal.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Crystal Palace vs Sunderland - Stream 3 [BACKUP]
+https://admin2.formaturamaxi.com.br/crystal.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Arosa vs Atlético Madrid
+https://tedesco.pawtner.com.au/prem1.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Arosa vs Atlético Madrid [BACKUP]
+https://tedesco.formaturamaxi.com.br/prem1.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Liverpool vs Bournemouth - Stream 2
+https://admin2.pawtner.com.au/main.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Liverpool vs Bournemouth - Stream 2 [BACKUP]
+https://admin2.formaturamaxi.com.br/main.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Liverpool vs Bournemouth - Stream 3
+https://admin.pawtner.com.au/itv.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Liverpool vs Bournemouth - Stream 3 [BACKUP]
+https://admin.formaturamaxi.com.br/itv.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Napoli vs Fiorentina
+https://admin2.pawtner.com.au/prem2.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Napoli vs Fiorentina [BACKUP]
+https://admin2.formaturamaxi.com.br/prem2.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Sporting CP vs Atlético CP - Stream 2 (ES)
+https://admin2.pawtner.com.au/beines.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Sporting CP vs Atlético CP - Stream 2 (ES) [BACKUP]
+https://admin2.formaturamaxi.com.br/beines.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Sporting CP vs Atlético CP - Stream 3 (EN)
+https://tedesco.pawtner.com.au/bein.m3u8
+#EXTINF:-1 group-title="ROXIESTREAMS SOCCER (VPN)",Sporting CP vs Atlético CP - Stream 3 (EN) [BACKUP]
+https://tedesco.formaturamaxi.com.br/bein.m3u8
